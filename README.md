@@ -2,8 +2,6 @@
 
 <img width="2400" height="900" alt="image" src="https://github.com/user-attachments/assets/6d822392-b173-490b-9dc1-90b22ce1dc59" />
 
-> **Status:** iPhone setup is documented from the Foqos project's own instructions. The Android guide is **untested**.
-
 ## How it works
 
 <img width="3200" height="1480" alt="image" src="https://github.com/user-attachments/assets/784ac88c-4ce3-4194-9707-e7ce1df714bb" />
@@ -22,6 +20,8 @@
 - A free blocker app (see below)
 
 ## Setup
+
+> **Status:** iPhone setup is documented in the Foqos project's own instructions. The Android guide is **untested**.
 
 - iPhone: [setup-ios.md](setup-ios.md) (uses [Foqos](https://github.com/awaseem/foqos), free and open source)
 - Android: [setup-android.md](setup-android.md) (**untested**)
