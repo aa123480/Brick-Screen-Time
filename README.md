@@ -16,7 +16,7 @@ The brick holds a passive NFC sticker (NTAG215). It has no battery and runs no c
 
 ## What you need
 
-- 1 NTAG215 NFC sticker (about 25 mm)
+- 1 NTAG215 NFC sticker (about 25 mm), [Amazon](https://a.co/d/00w1wipJ)
 - A 3D printer, or a printing service, for the shell
 - An NFC-capable phone
 - A free blocker app (see below)
