@@ -1,0 +1,9 @@
+# 3D model
+
+Put your own model files here (`.stl` or `.3mf`).
+
+- **Sticker size:** 25 mm NTAG215
+- **Printer, material, layer height, infill:** Bambu Lab X2D, Bambu PLA Matte or Basic, 0.2 mm Standard profile, default sparse infill (15%)
+- **Print orientation and supports:** Cavity facing up, no supports needed. Check the preview in Bambu Studio.
+- **Where the sticker sits:** Close to the surface that touches the phone, with no metal behind it.
+- **Pause:** Add a pause at layer 32. When the print stops, place the sticker in the cavity, then resume so the print covers it.
