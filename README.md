@@ -1,12 +1,12 @@
 # Brick Screen Time
 
-A DIY, near-free "brick" for your phone: tap a 3D-printed NFC block to lock your distracting apps and websites, tap it again to unlock. It adds one small physical step between you and the doomscroll.
+<img width="2400" height="900" alt="image" src="https://github.com/user-attachments/assets/6d822392-b173-490b-9dc1-90b22ce1dc59" />
 
 > **Status:** iPhone setup is documented from the Foqos project's own instructions. The Android guide is **untested**.
 
 ## How it works
 
-The brick holds a passive NFC sticker (NTAG215). It has no battery and runs no code. It only gives the phone something to detect. A free blocker app does the actual blocking.
+<img width="3200" height="1480" alt="image" src="https://github.com/user-attachments/assets/784ac88c-4ce3-4194-9707-e7ce1df714bb" />
 
 | Part | What it does |
 | --- | --- |
