@@ -1,0 +1,22 @@
+# Android setup (untested)
+
+> **Not tested.** I haven't run this on an Android phone. Treat it as a starting point and update it after you try it.
+
+Foqos is iPhone-only. Its README lists these Android alternatives:
+
+- [Switchly](https://switchly.saltyy.at/#features)
+- [Lock](https://lock-app.fr) (open source: [source](https://github.com/NathanLenias/lock-app))
+
+## General steps (check against your chosen app)
+
+1. Install one of the apps above and grant the permissions it asks for.
+2. Create a profile with the apps and websites to block.
+3. Choose NFC as the way to lock and unlock, then scan your NTAG215 sticker when asked.
+4. Test: lock, try a blocked app, tap again to unlock. Test the sticker inside the shell too.
+
+## To finish this guide
+
+- [ ] Pick one app and test it on a real device
+- [ ] Record the real menu names and steps
+- [ ] Note the phone model and Android version
+- [ ] Note any permissions that behave oddly
