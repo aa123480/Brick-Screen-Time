@@ -1,0 +1,38 @@
+# iPhone setup (Foqos)
+
+Foqos is a free, open-source blocker that works with NFC tags. These steps follow its README. Menu names can change between versions.
+
+## 1. Install and allow Screen Time
+
+1. Install [Foqos](https://apps.apple.com/app/id6736793117) from the App Store.
+2. Allow Screen Time access when it asks.
+
+## 2. Make a profile
+
+1. Create a profile (for example, "Lock in").
+2. Choose the apps and websites to block. Leave out Phone, Messages, Maps and anything you need for school or work.
+3. Pick the **NFC** blocking strategy: scan to start, scan the same tag again to stop.
+4. Scan your sticker when asked.
+
+Foqos can also write a profile link to a tag from inside the app, which is handy if the tap doesn't fire.
+
+## 3. Test
+
+Start the profile, try a blocked app (it should not open), then scan again to unlock. Test with the sticker inside the shell too.
+
+## 4. Optional: tap without opening Foqos
+
+Use a Shortcuts automation so a tap toggles the profile directly.
+
+1. Shortcuts, then Automation, then **+**, then **NFC**. Scan the sticker and name it.
+2. Turn on **Run Immediately** and **Notify When Run**.
+3. Add **Check if Foqos Session is Active** and turn off **Show When Run**.
+4. Add an **If** block: if active, **Stop Foqos Profile**; otherwise **Start Foqos Profile**. Select your profile in both.
+
+Don't use the in-app NFC link and the Shortcuts automation on the same tag without testing, since they can both trigger.
+
+## Troubleshooting
+
+- **Won't scan:** hold the top of the phone against the sticker, remove thick cases, test the bare sticker.
+- **Still won't scan:** an NFC tools app may need to format the tag as NDEF. Don't set a lock or password.
+- **Won't unlock:** if the profile has strict unlock rules, only the approved tag can stop it. Keep a way to stop it from inside the app.
