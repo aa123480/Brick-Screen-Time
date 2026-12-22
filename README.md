@@ -44,4 +44,4 @@ See [3d-model/README.md](3d-model/README.md) for print settings and how to place
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache. Customize and make into your own.
